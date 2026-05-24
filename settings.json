@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "LAPATASMP-ZuHt.aternos.me",
-    "port": 40880,
+    "ip": "LifesteelTokenSmp.aternos.me",
+    "port": 57661,
     "version": "1.21.11",
     "try-creative": false
   },
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "uyjfhjfyjyrshsursufoyf",
-        "itiuttgikyfir686yfu",
-        "Wdhgdhddudtg"
+        "Shadownoxx tari ma randi zenixy tari ma bhi randi",
+        "jo samar ko kuch bola uski ma randi",
+        "andi mandi sandi jo bola samar ka kuch uski ma randi"
       ]
     },
     "chat-log": true,
